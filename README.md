@@ -1,5 +1,5 @@
+![Madiksan-Edu](IMG-20261227-WA0095%281%29.jpg) 
 # Madiksan-Edu
-
 ### Belajar AI & IT Gratis Bahasa Warung Kopi, buat yang Belajar Otodidak
 
 *Sodaqoh digital atas nama Bapak Madiksan & Ibu Sutinah*
