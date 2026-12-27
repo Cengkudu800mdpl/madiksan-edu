@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Madiksan-Edu | Belajar AI & IT Bahasa Warung Kopi</title>
+<meta name="description" content="Belajar AI & IT Gratis Bahasa Warung Kopi, buat yang Belajar Otodidak">
+<style>
+*{box-sizing:border-box}
+body{background:#0a0a0a;color:#eee;font-family:sans-serif;margin:0;line-height:1.7;font-size:17px}
+.wrap{max-width:760px;margin:auto;padding:18px}
+img.poster{width:100%;border-radius:16px;display:block}
+h1{font-size:34px;margin:18px 0 4px}
+.tag{color:#ffb347;font-size:19px;margin:0 0 8px}
+.sodaqoh{color:#aaa;font-style:italic}
+.btn{display:block;width:100%;padding:15px;margin:10px 0;border:0;border-radius:12px;background:#ff7a18;color:#111;font-size:17px;font-weight:bold;text-align:center;text-decoration:none;cursor:pointer}
+.btn2{background:#12303a;color:#4dd8ff;border:1px solid #4dd8ff}
+.btn3{background:#1c1c1c;color:#eee;border:1px solid #444}
+.card{background:#151515;border:1px solid #2b2b2b;border-radius:16px;padding:18px;margin:18px 0}
+.prompt{background:#0d222b;border:1px dashed #4dd8ff;border-radius:12px;padding:14px;color:#c9f3ff}
+.locked{opacity:.75}
+hr{border:0;border-top:1px solid #333;margin:26px 0}
+.small{font-size:14px;color:#999}
+#toast{display:none;background:#1e7a34;color:#fff;padding:12px;border-radius:10px;text-align:center;margin:10px 0;font-weight:bold}
+</style>
+</head>
+<body>
+<div class="wrap" id="atas">
+<img class="poster" src="IMG-20261227-WA0095%281%29.jpg" alt="Madiksan-Edu">
+<h1>Madiksan-Edu</h1>
+<p class="tag"><b>Belajar AI &amp; IT Gratis Bahasa Warung Kopi, buat yang Belajar Otodidak</b></p>
+<p class="sodaqoh">Sodaqoh digital atas nama Bapak Madiksan &amp; Ibu Sutinah</p>
+
+<a class="btn" href="#episode1">▶ Baca Episode 1</a>
+<button class="btn btn2" onclick="copyPrompt()">📋 Copy Prompt Latihan</button>
+<button class="btn btn3" onclick="toggleFont()">Aa Huruf Gede / Kecil</button>
+<button class="btn btn3" onclick="shareWA()">💬 Share ke WhatsApp</button>
+<div id="toast">✅ Prompt ke-copy Muse, tinggal paste ke AI</div>
+
+<div class="card" id="episode1">
+<h2>Episode 1: Kopi Aja Nggak Cukup</h2>
+<p>Jam 11 malam. Skripsi belum jalan, kuota tinggal dikit, buka AI gratisan, lo ketik: "buatkan skripsi". Jawabannya ngawur, umum, nggak nyambung. Lo tutup HP. "AI ternyata bodoh."</p>
+<p>Padahal bukan AI-nya bodoh. Lo mesennya yang kurang jelas.</p>
+<p>Di warung kopi lo nggak cuma bilang "kopi". Lo bilang, "Kopi tubruk, gula dikit, gelas kecil, jangan terlalu panas." Tukangnya langsung paham.</p>
+<p>Ke AI juga gitu. Itu namanya <b>Prompt</b>: cara lo mesen ke AI. Makin jelas pesenan lo, makin bener yang datang.</p>
+<h3>Coba Sendiri, 2 Menit Aja</h3>
+<p>Jangan ketik "jelaskan fotosintesis". Ketik ini:</p>
+<div class="prompt" id="promptText">Jelaskan fotosintesis kayak ke anak warung kopi, pakai contoh daun singkong, maksimal 5 kalimat.</div>
+<button class="btn" onclick="copyPrompt()">📋 Copy Prompt Ini</button>
+<p>Beda nggak hasilnya?</p>
+<p><b>Jurus hari ini:</b> Prompt yang bener itu ada 3: mau apa, buat siapa, seberapa panjang. Kayak mesen kopi, jelas di awal, nggak salah datang.</p>
+</div>
+
+<div class="card locked">
+<h2>🔒 Episode 2: Pede Tapi Ngarang</h2>
+<p>Kenapa AI bisa jawab pede banget, padahal ngarang? Dan jurus biar lo nggak ketipu...</p>
+<p><b>Rilis tanggal 1 &amp; 15.</b> Ditunggu ya, yang belajar otodidak.</p>
+</div>
+
+<a class="btn btn3" href="#atas">⬆ Balik ke Atas</a>
+<hr>
+<p class="sodaqoh">Madiksan-Edu rilis tiap tanggal 1 &amp; 15. Gratis, buat yang belajar otodidak.</p>
+<p class="sodaqoh">Sodaqoh digital atas nama Bapak Madiksan &amp; Ibu Sutinah</p>
+<p class="small">Madiksan-Edu, genuine part Rural Architect, Cengkudu 800 mdpl.</p>
+</div>
+<script>
+let gede=false;
+function copyPrompt(){
+  const teks=document.getElementById('promptText').innerText;
+  if(navigator.clipboard){navigator.clipboard.writeText(teks);}
+  const t=document.getElementById('toast');
+  t.style.display='block';
+  setTimeout(function(){t.style.display='none';},3000);
+}
+function toggleFont(){
+  gede=!gede;
+  document.body.style.fontSize=gede?'21px':'17px';
+}
+function shareWA(){
+  const teks='Madiksan-Edu: Belajar AI & IT Gratis Bahasa Warung Kopi, buat yang Belajar Otodidak. Episode 1: Kopi Aja Nggak Cukup. '+location.href;
+  window.open('https://wa.me/?text='+encodeURIComponent(teks),'_blank');
+}
+</script>
+</body>
+</html>
